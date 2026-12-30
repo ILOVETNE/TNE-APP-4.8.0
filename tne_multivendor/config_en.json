@@ -420,7 +420,8 @@
 "stockStatus":"instock",
 "inStock":true,
 "order":"desc",
-"showSeeAll":false
+"showSeeAll":false,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -479,7 +480,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -538,7 +540,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "name":"Muga Silk, Straight from Assam",
@@ -595,7 +598,8 @@
 "showCartButtonWithQuantity":false,
 "search":"muga",
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -657,7 +661,8 @@
 "inStock":true,
 "minPrice":1.0,
 "maxPrice":499.0,
-"order":"desc"
+"order":"desc",
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -703,7 +708,7 @@
 "backgroundColor":"fff7e9ed",
 "showListingType":true,
 "showPhoneNumber":false,
-"showStockStatus":true,
+"showStockStatus":false,
 "backgroundHeight":300,
 "backgroundRadius":24,
 "enableAutoSliding":false,
@@ -719,7 +724,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -779,7 +785,8 @@
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
 "inStock":true,
-"order":"desc"
+"order":"desc",
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1049,7 +1056,7 @@
 "backgroundColor":"fff7ecd0",
 "showListingType":true,
 "showPhoneNumber":false,
-"showStockStatus":true,
+"showStockStatus":false,
 "backgroundBoxFit":"contain",
 "backgroundHeight":300,
 "backgroundRadius":20,
@@ -1066,7 +1073,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1128,7 +1136,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1190,7 +1199,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1251,7 +1261,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1297,7 +1308,7 @@
 "backgroundColor":"ffe7e8f6",
 "showListingType":true,
 "showPhoneNumber":false,
-"showStockStatus":true,
+"showStockStatus":false,
 "backgroundHeight":225,
 "backgroundRadius":0,
 "enableAutoSliding":false,
@@ -1313,7 +1324,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1375,7 +1387,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1420,7 +1433,7 @@
 "backgroundColor":"fff8bbd0",
 "showListingType":true,
 "showPhoneNumber":false,
-"showStockStatus":true,
+"showStockStatus":false,
 "backgroundRadius":10,
 "enableAutoSliding":false,
 "showCartIconColor":false,
@@ -1435,7 +1448,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1445,7 +1459,7 @@
 {
 "font":"Roboto",
 "type":"static",
-"title":"Natural Goodness of the Northeast\nHoney, teas, spices and foods",
+"title":"Natural Goodness of the Northeast: honey, teas, spices and foods",
 "height":64,
 "layout":"header_text",
 "rotate":[],
@@ -1513,7 +1527,7 @@
 "cartIconRadius":14,
 "showCartButton":false,
 "backgroundImage":"https://trello.com/1/cards/68344718e08ec8cdcfb129ca/attachments/68362d145ee2bf4f4d243d59/download/5.png",
-"showStockStatus":true,
+"showStockStatus":false,
 "backgroundHeight":280,
 "backgroundRadius":5,
 "enableAutoSliding":false,
@@ -1526,7 +1540,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":8,
@@ -1572,7 +1587,7 @@
 "backgroundColor":"ffc4cfc2",
 "showListingType":true,
 "showPhoneNumber":false,
-"showStockStatus":true,
+"showStockStatus":false,
 "backgroundHeight":225,
 "backgroundRadius":0,
 "enableAutoSliding":false,
@@ -1588,7 +1603,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1633,7 +1649,7 @@
 "backgroundColor":"ffe7e8f6",
 "showListingType":true,
 "showPhoneNumber":false,
-"showStockStatus":true,
+"showStockStatus":false,
 "backgroundHeight":238,
 "backgroundRadius":0,
 "enableAutoSliding":false,
@@ -1649,7 +1665,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "name":"Musical Instruments",
@@ -1710,7 +1727,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -1757,7 +1775,7 @@
 "backgroundColor":"ffa1887f",
 "showListingType":true,
 "showPhoneNumber":false,
-"showStockStatus":true,
+"showStockStatus":false,
 "backgroundBoxFit":"contain",
 "backgroundHeight":300,
 "backgroundRadius":0,
@@ -1774,7 +1792,8 @@
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
 "stockStatus":"instock",
-"inStock":true
+"inStock":true,
+"showInStockBadge":false
 },
 {
 "height":10,
@@ -2528,7 +2547,8 @@
 "showProductCardCategory":false,
 "hideEmptyProductListRating":false,
 "showCartButtonWithQuantity":false,
-"stockStatus":"instock"
+"stockStatus":"instock",
+"showInStockBadge":false
 },
 "Background":{
 "fit":"contain",
