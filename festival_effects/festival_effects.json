@@ -1,0 +1,18 @@
+{
+  "mode": "off",
+  "effect": "fireworks",
+  "pages": ["home"],
+  "frequency": "daily",
+  "seconds": 5.5,
+  "website": { "mode": "auto", "effect": "fireworks", "pages": ["home"], "frequency": "daily", "seconds": 5.5 },
+  "festivals": [
+    { "name": "New Year", "effect": "fireworks", "from": "01-01", "until": "01-05" },
+    { "name": "Magh Bihu", "effect": "embers", "from": "01-06", "until": "01-16" },
+    { "name": "Yaoshang and Holi", "effect": "powder", "from": "2027-03-20", "until": "2027-03-26" },
+    { "name": "Rongali Bihu and Bwisagu", "effect": "petals", "from": "04-01", "until": "04-20" },
+    { "name": "Kati Bihu", "effect": "gamosa", "from": "10-17", "until": "10-19" },
+    { "name": "Diwali", "effect": "diyas", "from": "2027-10-27", "until": "2027-10-31" },
+    { "name": "Hornbill Festival", "effect": "hornbill", "from": "12-01", "until": "12-10" },
+    { "name": "Christmas", "effect": "snow", "from": "12-20", "until": "12-26" }
+  ]
+}
