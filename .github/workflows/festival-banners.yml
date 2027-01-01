@@ -1,0 +1,35 @@
+name: Festival banners
+
+on:
+  schedule:
+    # 00:10 and 02:10 in India. GitHub can start late or skip a run, so twice.
+    - cron: '40 18 * * *'
+    - cron: '40 20 * * *'
+  push:
+    branches: [main]
+    paths: ['festival_banners/**']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: festival-banners
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - run: python3 festival_banners/update_banners.py
+      - name: Save when something changed
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name 'festival-banners'
+          git config user.email 'festival-banners@users.noreply.github.com'
+          git commit -m 'Festival banners: update for today'
+          git push

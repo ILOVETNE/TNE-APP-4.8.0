@@ -1,0 +1,21 @@
+{
+  "enabled": true,
+  "banners": [
+    {
+      "name": "New Year 2027",
+      "approved": true,
+      "from": "2027-01-01",
+      "until": "2027-01-05",
+      "image": "new_year_2027.webp",
+      "sites": { "tne_multivendor": { "category": "1007" } }
+    },
+    {
+      "name": "Magh Bihu",
+      "approved": true,
+      "from": "01-06",
+      "until": "01-16",
+      "image": "magh_bihu.webp",
+      "sites": { "tne_multivendor": { "category": "883" } }
+    }
+  ]
+}
