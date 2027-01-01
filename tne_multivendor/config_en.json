@@ -46,6 +46,16 @@
 "items":[
 {
 "type":"image",
+"image":"https://raw.githubusercontent.com/ILOVETNE/TNE-APP-4.8.0/refs/heads/main/festival_banners/new_year_2027.webp",
+"category":"1007",
+"products":[],
+"productLength":3,
+"showSubcategory":false,
+"bannerWithProduct":false,
+"defaultShowProduct":false
+},
+{
+"type":"image",
 "image":"https://trello.com/1/cards/68eaacdbc0be69b60613b7d2/attachments/69de315e88344216d7a32399/download/Bihu_Banner.webp",
 "video":"",
 "products":[],
